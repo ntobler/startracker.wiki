@@ -15,7 +15,7 @@ This portion of the wiki is dedicated to the electronics and PCB development.
 ### STM32
 STM32...
 Cortex-M4 with FPU for fast floating point calculations
-### Batter charging and management
+### Battery charging and management
 ?
 ### USB-C connector
 MOLEX 105450-0101
