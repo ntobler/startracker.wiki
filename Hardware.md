@@ -13,15 +13,17 @@ This portion of the wiki is dedicated to the electronics and PCB development.
 
 ## Component selection for individual functions
 ### STM32
-STM32...
-Cortex-M4 with FPU for fast floating point calculations
+__Proposed:__  
+STM32F401CBU6 Cortex-M4 128k Flash 64k RAM  
+STM32F411CCU6 Cortex-M4 256k Flash 128k RAM
 ### Battery charging and management
 ?
 ### USB-C connector
 MOLEX 105450-0101
 ### 9DOF IMU
+__Proposed:__  
 InvenSense ICM-20948
 ### Stepper motor driver
 Texas Instruments DRV8833 dual 1.5A H-bridge
 ### Connectors for motors and periphery
-JST XH 2.54mm
+JST XH 2.5mm
