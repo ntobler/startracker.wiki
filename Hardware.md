@@ -24,6 +24,8 @@ MOLEX 105450-0101
 __Proposed:__  
 InvenSense ICM-20948
 ### Stepper motor driver
-Texas Instruments DRV8833 dual 1.5A H-bridge
+- Texas Instruments DRV8833 dual 1.5A H-bridge
+- Allegro A4988
+- Trinamics TMC220X/TMC2224
 ### Connectors for motors and periphery
 JST XH 2.5mm
