@@ -5,6 +5,6 @@ At a later stage you maybe find documentation and setup instructions here.
 
 ## Table of content
 
-- Software
+- [Software STM](https://github.com/ntobler/startracker/wiki/Software-(STM))
 - [Hardware](https://github.com/ntobler/startracker/wiki/Hardware)
 - Mechanics
