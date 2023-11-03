@@ -10,22 +10,25 @@ This portion of the wiki is dedicated to the electronics and PCB development.
 - 9DOF inertial measurement unit (Gyro+Accel+Compass)
 - red/yellow OLED display for UI
 - Buttons and/or switches for UI and power
+- Preferably all components soldered with JLC assembly
 
 ## Component selection for individual functions
 ### STM32
-__Proposed:__  
-STM32F401CBU6 Cortex-M4 128k Flash 64k RAM  
-STM32F411CCU6 Cortex-M4 256k Flash 128k RAM
+- STM32F411CCU6 Cortex-M4 256k Flash 128k RAM
 ### Battery charging and management
-?
+- Same as Cats Ground Station https://www.catsystems.io/ground-station-1
+### Supply for raspi and motors
+- RT4812GJ8F 2A Synchronous Boost converter (1x for rpi)  
+- for motors a higher voltage than 5.5V is probably required -> defined required voltage/current, find suitable booster
 ### USB-C connector
-MOLEX 105450-0101
+- MOLEX 105450-0101
 ### 9DOF IMU
-__Proposed:__  
-InvenSense ICM-20948
+- InvenSense ICM-20948
+### Buttons, Switches and Display
+- D-pad with one separate button for operation  
+- Powerswitch maybe via power mosfet (inrush!)  
+- I2C and 3.3V for display on JST connector
 ### Stepper motor driver
-- Texas Instruments DRV8833 dual 1.5A H-bridge
-- Allegro A4988
-- Trinamics TMC220X/TMC2224
+- Trinamics TMC2208
 ### Connectors for motors and periphery
-JST XH 2.5mm
+- JST XH 2.5mm
