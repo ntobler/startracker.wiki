@@ -19,7 +19,7 @@ This portion of the wiki is dedicated to the electronics and PCB development.
 - Same as Cats Ground Station https://www.catsystems.io/ground-station-1
 ### Supply for raspi and motors
 - RT4812GJ8F 2A Synchronous Boost converter (1x for rpi)  
-- for motors a higher voltage than 5.5V is probably required -> defined required voltage/current, find suitable booster
+- MT3540-F23 1.5A Boost converter 2.5V-28V (for motors)
 ### USB-C connector
 - MOLEX 105450-0101
 ### 9DOF IMU
