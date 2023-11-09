@@ -23,7 +23,7 @@ This portion of the wiki is dedicated to the electronics and PCB development.
 ### USB-C connector
 - MOLEX 105450-0101
 ### 9DOF IMU
-- InvenSense ICM-20948
+- MPU-9250
 ### Buttons, Switches and Display
 - D-pad with one separate button for operation  
 - Powerswitch maybe via power mosfet (inrush!)  
