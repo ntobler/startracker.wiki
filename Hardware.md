@@ -32,3 +32,8 @@ This portion of the wiki is dedicated to the electronics and PCB development.
 - Trinamics TMC2208
 ### Connectors for motors and periphery
 - JST XH 2.5mm
+
+## JLCPCB Order parameters for circuit board
+### 1.6mm
+### 4-Layer
+### board stackup JLC04161H-3313 (only used for USB, so not hugely important)
